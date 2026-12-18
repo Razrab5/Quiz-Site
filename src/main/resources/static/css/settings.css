@@ -1,0 +1,153 @@
+
+.settings-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 80vh;
+    padding: 60px 20px;
+}
+
+.settings-card {
+    width: 100%;
+    max-width: 650px;
+    padding: 35px;
+    background: linear-gradient(145deg, #24213b, #191827);
+    border: 1px solid rgba(166, 138, 255, 0.2);
+    border-radius: 22px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.settings-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.settings-heading h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.settings-heading p {
+    color: #aaaabd;
+    font-size: 14px;
+}
+
+.profile-info {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 22px;
+    background: #141321;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+.profile-avatar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 65px;
+    height: 65px;
+    background: #332858;
+    border-radius: 50%;
+    font-size: 30px;
+}
+
+.profile-info h2 {
+    font-size: 20px;
+    margin-bottom: 6px;
+}
+
+.profile-info p {
+    color: #aaaabd;
+    font-size: 13px;
+}
+
+.settings-section {
+    margin-bottom: 25px;
+}
+
+.settings-section h3 {
+    margin-bottom: 12px;
+    font-size: 17px;
+}
+
+.setting-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 17px;
+    background: #141321;
+    border-radius: 10px;
+    color: #aaaabd;
+    font-size: 14px;
+}
+
+.setting-row strong {
+    color: #ffffff;
+    text-align: right;
+}
+
+.settings-actions {
+    margin-top: 30px;
+}
+
+.settings-actions button {
+    width: 100%;
+    cursor: pointer;
+}
+
+.button-secondary {
+    padding: 14px;
+    background: #39334f;
+    color: #ffffff;
+    border: 1px solid #625486;
+    border-radius: 10px;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.button-secondary:hover {
+    background: #51466f;
+}
+
+.settings-message {
+    min-height: 20px;
+    margin-top: 15px;
+    text-align: center;
+    color: #a68aff;
+    font-size: 14px;
+}
+
+.settings-back {
+    display: block;
+    margin-top: 20px;
+    text-align: center;
+    color: #aaaabd;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.settings-back:hover {
+    color: #a68aff;
+}
+
+@media (max-width: 500px) {
+    .settings-card {
+        padding: 22px 18px;
+    }
+
+    .settings-heading h1 {
+        font-size: 27px;
+    }
+
+    .setting-row {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .setting-row strong {
+        text-align: left;
+    }
+}

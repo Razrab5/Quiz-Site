@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizSite — Викторина</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/quiz.css">
+</head>
+<body>
+
+<header class="header">
+    <a href="/" class="logo">Quiz<span>Site</span></a>
+
+    <nav class="navigation">
+        <a href="/">Главная</a>
+        <a href="/leaderboard.html">Рейтинг</a>
+    </nav>
+</header>
+
+<main class="quiz-container">
+
+    <section class="quiz-heading">
+        <p class="eyebrow">ВРЕМЯ ПРОВЕРИТЬ СЕБЯ</p>
+        <h1>Викторина</h1>
+        <p>Выбирай правильные ответы и набирай баллы!</p>
+    </section>
+
+    <section class="quiz-card">
+
+        <div class="quiz-top">
+            <span id="question-counter">Загрузка вопросов...</span>
+            <span id="question-category"></span>
+        </div>
+
+        <div class="progress-track">
+            <div class="progress-fill" id="progress-fill"></div>
+        </div>
+
+        <h2 id="question-text">Загружаем вопросы...</h2>
+
+        <div class="answers" id="answers">
+            <!-- Варианты ответов появятся через JavaScript -->
+        </div>
+
+        <p class="quiz-message" id="quiz-message"></p>
+
+        <button class="button button-primary next-button"
+                id="next-button"
+                disabled>
+            Следующий вопрос
+        </button>
+
+    </section>
+
+    <div class="quiz-footer">
+        <a href="/">← Вернуться на главную</a>
+    </div>
+
+</main>
+
+<script src="/js/quiz.js"></script>
+
+</body>
+</html>

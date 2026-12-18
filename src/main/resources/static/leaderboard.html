@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizSite — Таблица лидеров</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/leaderboard.css">
+</head>
+<body>
+
+<header class="header">
+    <a href="/" class="logo">Quiz<span>Site</span></a>
+
+    <nav class="navigation">
+        <a href="/">Главная</a>
+        <a href="/quiz.html">Викторина</a>
+        <a href="/login.html">Войти</a>
+    </nav>
+</header>
+
+<main class="leaderboard-container">
+
+    <section class="leaderboard-heading">
+        <p class="eyebrow">ЛУЧШИЕ ИЗ ЛУЧШИХ</p>
+        <h1>🏆 Таблица лидеров</h1>
+        <p>Смотри результаты игроков и занимай первое место!</p>
+    </section>
+
+    <section class="leaderboard-card">
+
+        <div class="leaderboard-top">
+            <h2>Лучшие игроки</h2>
+            <span>ТОП-10</span>
+        </div>
+
+        <div class="leaderboard-table-wrapper">
+            <table class="leaderboard-table">
+                <thead>
+                    <tr>
+                        <th>Место</th>
+                        <th>Игрок</th>
+                        <th>Баллы</th>
+                        <th>Дата</th>
+                    </tr>
+                </thead>
+
+                <tbody id="leaderboard-body">
+                    <tr>
+                        <td colspan="4" class="loading-message">
+                            Загружаем рейтинг...
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <p id="leaderboard-message"></p>
+
+        <div class="leaderboard-actions">
+            <a href="/quiz.html" class="button button-primary">
+                Пройти викторину
+            </a>
+        </div>
+
+    </section>
+
+</main>
+
+<footer class="footer">
+    <p>© 2026 QuizSite. Проверь свои знания!</p>
+</footer>
+
+<script src="/js/leaderboard.js"></script>
+
+</body>
+</html>

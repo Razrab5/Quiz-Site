@@ -1,0 +1,126 @@
+
+.leaderboard-container {
+    width: 100%;
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 55px 25px;
+}
+
+.leaderboard-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.leaderboard-heading h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.leaderboard-heading > p:last-child {
+    color: #aaaabd;
+}
+
+.leaderboard-card {
+    padding: 30px;
+    background: #1c1b2b;
+    border: 1px solid rgba(166, 138, 255, 0.18);
+    border-radius: 20px;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.2);
+}
+
+.leaderboard-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.leaderboard-top h2 {
+    font-size: 23px;
+}
+
+.leaderboard-top span {
+    padding: 8px 14px;
+    color: #b69cff;
+    background: #302748;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.leaderboard-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.leaderboard-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 550px;
+}
+
+.leaderboard-table th {
+    padding: 18px 15px;
+    color: #aaaabd;
+    text-align: left;
+    font-size: 13px;
+    font-weight: normal;
+    border-bottom: 1px solid #39364e;
+}
+
+.leaderboard-table td {
+    padding: 20px 15px;
+    color: #ffffff;
+    font-size: 14px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.leaderboard-table tbody tr {
+    transition: background 0.2s;
+}
+
+.leaderboard-table tbody tr:hover {
+    background: #27253a;
+}
+
+.leaderboard-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.leaderboard-table .loading-message {
+    text-align: center;
+    color: #aaaabd;
+    padding: 35px;
+}
+
+.leaderboard-actions {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+#leaderboard-message {
+    margin-top: 20px;
+    text-align: center;
+    color: #aaaabd;
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+    .leaderboard-container {
+        padding: 35px 15px;
+    }
+
+    .leaderboard-card {
+        padding: 20px 12px;
+    }
+
+    .leaderboard-heading h1 {
+        font-size: 29px;
+    }
+
+    .leaderboard-top h2 {
+        font-size: 19px;
+    }
+}

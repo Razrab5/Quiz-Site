@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizSite — Результат</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/result.css">
+</head>
+<body>
+
+<header class="header">
+    <a href="/" class="logo">Quiz<span>Site</span></a>
+
+    <nav class="navigation">
+        <a href="/">Главная</a>
+        <a href="/leaderboard.html">Рейтинг</a>
+    </nav>
+</header>
+
+<main class="result-container">
+
+    <div class="result-card">
+        <div class="result-icon">🏆</div>
+
+        <p class="eyebrow">ВИКТОРИНА ЗАВЕРШЕНА</p>
+
+        <h1>Твой результат</h1>
+
+        <div class="score-circle">
+            <strong id="score">0</strong>
+            <span id="total">из 0</span>
+        </div>
+
+        <h2 id="result-message">Отличная работа!</h2>
+
+        <p class="result-description" id="percentage">
+            Твой результат: 0%
+        </p>
+
+        <div class="result-buttons">
+            <a href="/quiz.html" class="button button-primary">
+                Играть ещё раз
+            </a>
+
+            <a href="/leaderboard.html" class="button button-secondary">
+                Таблица лидеров
+            </a>
+        </div>
+
+        <a href="/" class="back-link">Вернуться на главную</a>
+    </div>
+
+</main>
+
+<footer class="footer">
+    <p>© 2026 QuizSite. Проверь свои знания!</p>
+</footer>
+
+<script src="/js/result.js"></script>
+
+</body>
+</html>
